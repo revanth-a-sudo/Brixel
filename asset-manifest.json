@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/Brixel/static/css/main.6fb761fb.css",
+    "main.js": "/Brixel/static/js/main.2845078e.js",
+    "static/media/man.png": "/Brixel/static/media/man.481536fe111384fbb05b.png",
+    "static/media/bg.png": "/Brixel/static/media/bg.d2ad2ea1284240891d2d.png",
+    "static/media/bootstrap-icons.woff?": "/Brixel/static/media/bootstrap-icons.1295669cd4e305c97f2c.woff",
+    "static/media/bootstrap-icons.woff2?": "/Brixel/static/media/bootstrap-icons.92ea18a81d737146ff04.woff2",
+    "index.html": "/Brixel/index.html",
+    "main.6fb761fb.css.map": "/Brixel/static/css/main.6fb761fb.css.map",
+    "main.2845078e.js.map": "/Brixel/static/js/main.2845078e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6fb761fb.css",
+    "static/js/main.2845078e.js"
+  ]
+}
